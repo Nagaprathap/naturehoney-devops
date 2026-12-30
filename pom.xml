@@ -20,5 +20,7 @@
   <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-compiler-plugin</artifactId><version>3.13.0</version></plugin>
   <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-war-plugin</artifactId><version>3.4.0</version><configuration><failOnMissingWebXml>false</failOnMissingWebXml></configuration></plugin>
   <plugin><groupId>org.apache.maven.plugins</groupId><artifactId>maven-surefire-plugin</artifactId><version>3.5.2</version></plugin>
+      <sonar.host.url>http://54.252.206.207:9000/</sonar.host.url>
+    <sonar.token>squ_529ff2f7c94d896ec67f9c96e89397c8ad510180</sonar.token>
  </plugins></build>
 </project>
